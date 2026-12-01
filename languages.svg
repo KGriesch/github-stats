@@ -134,16 +134,16 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #3178c6; 
-  width: 96.763%;
+  width: 97.656%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 1.708%;
+  width: 1.464%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 1.355%;
+  width: 0.796%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.173%;
+  width: 0.084%;
 " class="progress-item"></span>
 </span>
 </div>
@@ -164,7 +164,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">TypeScript</span>
-  <span class="percent">96.76%</span>
+  <span class="percent">97.66%</span>
 </li>
 <li style="animation-delay: 300ms;">
   <svg 
@@ -180,7 +180,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">1.71%</span>
+  <span class="percent">1.46%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -196,7 +196,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">JavaScript</span>
-  <span class="percent">1.36%</span>
+  <span class="percent">0.80%</span>
 </li>
 <li style="animation-delay: 600ms;">
   <svg 
@@ -212,7 +212,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Dockerfile</span>
-  <span class="percent">0.17%</span>
+  <span class="percent">0.08%</span>
 </li>
 
 
